@@ -1,0 +1,47 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "bottomslot",
+      "priority": 97,
+      "codesByBackpackType": {
+        "normal": {
+          "bottomslot": "firewood"
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/firewood.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "bottomslot",
+      "priority": 97,
+      "codesByBackpackType": {
+        "normal": {
+          "bottomslot": "firewood"
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/firewood-aged.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "bottomslot",
+      "priority": 98,
+      "codesByBackpackType": {
+        "normal": {
+          "bottomslot": "bamboo"
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/bamboostakes.json",
+    "side": "server"
+  }
+]

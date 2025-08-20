@@ -1,0 +1,80 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes",
+    "value": {
+      "backpackdisplayprops": {
+        "slot": "leftslot",
+        "priority": 99,
+        "codesByBackpackType": {
+          "normal": {
+            "leftslot": "rope"
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/rope.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "leftslot",
+      "priority": 50,
+      "codesByBackpackType": {
+        "normal": {
+          "leftslot": "tuningcylinder",
+          "bpcylindercolorByType": {
+            "*-1": "liquid/dye/red",
+            "*-2": "liquid/dye/green",
+            "*-3": "liquid/dye/orange",
+            "*-4": "liquid/dye/purple",
+            "*-5": "liquid/dye/yellow",
+            "*-6": "liquid/dye/blue",
+            "*-7": "liquid/dye/brown",
+            "*-8": "liquid/dye/gray",
+            "*-9": "liquid/dye/black",
+            "*-10": "creative/col36"
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/tuningcylinder.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "leftslot",
+      "priority": 101,
+      "codesByBackpackType": {
+        "normal": {
+          "leftslotByType": {
+            "*": "mushroom/{mushroom}"
+          }
+        }
+      }
+    },
+    "file": "game:blocktypes/plant/mushroom-side.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "leftslot",
+      "priority": 101,
+      "codesByBackpackType": {
+        "normal": {
+          "leftslotByType": {
+            "*": "mushroom/{mushroom}"
+          }
+        }
+      }
+    },
+    "file": "game:blocktypes/plant/mushroom.json",
+    "side": "server"
+  }
+]

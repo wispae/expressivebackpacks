@@ -1,0 +1,278 @@
+{
+	"editor": {
+		"collapsedPaths": "",
+		"allAngles": true,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+  "textures": {
+    "bark": "game:block/wood/firewood/bark",
+    "side": "game:block/wood/firewood/side",
+    "south": "game:block/wood/firewood/south",
+    "ropeold": "game:item/resource/ropeold"
+  },
+	"elements": [
+		{
+			"name": "attachment_base",
+			"stepParentName": "backpack",
+			"from": [ 0.0, 0.0, 0.0 ],
+			"to": [ 0.0, 0.0, 0.0 ],
+			"faces": {
+				"north": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"east": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"south": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"west": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"up": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"down": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+			},
+			"children": [
+				{
+					"name": "attachment_base2",
+					"from": [ 0.0, 0.0, 0.0 ],
+					"to": [ 0.0, 0.0, 0.0 ],
+					"faces": {
+						"north": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+						"east": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+						"south": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+						"west": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+						"up": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+						"down": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+					},
+					"children": [
+						{
+							"name": "firewood1",
+							"from": [ 1.8009, -6.1, -0.2022 ],
+							"to": [ 3.4009, -4.5, 6.1978 ],
+							"rotationOrigin": [ 2.6, -5.3, 3.0 ],
+							"rotationY": 90.0,
+							"faces": {
+								"north": { "texture": "#south", "uv": [ 0.0, 12.0, 4.0, 16.0 ], "autoUv": false },
+								"east": { "texture": "#side", "uv": [ 0.0, 4.0, 16.0, 8.0 ], "autoUv": false },
+								"south": { "texture": "#south", "uv": [ 12.0, 0.0, 16.0, 4.0 ], "autoUv": false },
+								"west": { "texture": "#bark", "uv": [ 0.0, 3.5, 16.0, 7.5 ], "autoUv": false },
+								"up": { "texture": "#bark", "uv": [ 0.0, 11.5, 16.0, 15.5 ], "rotation": 90, "autoUv": false },
+								"down": { "texture": "#side", "uv": [ 0.0, 7.5, 16.0, 11.5 ], "rotation": 90, "autoUv": false }
+							}
+						},
+						{
+							"name": "firewood2",
+							"from": [ 1.8, -6.1, -2.0 ],
+							"to": [ 3.4, -4.5, 4.4 ],
+							"rotationOrigin": [ 2.6, -5.3, 1.2 ],
+							"rotationX": -30.0,
+							"rotationY": 90.0,
+							"faces": {
+								"north": { "texture": "#south", "uv": [ 0.0, 12.0, 4.0, 16.0 ], "autoUv": false },
+								"east": { "texture": "#side", "uv": [ 0.0, 4.0, 16.0, 8.0 ], "autoUv": false },
+								"south": { "texture": "#south", "uv": [ 12.0, 0.0, 16.0, 4.0 ], "autoUv": false },
+								"west": { "texture": "#bark", "uv": [ 0.0, 3.5, 16.0, 7.5 ], "autoUv": false },
+								"up": { "texture": "#bark", "uv": [ 0.0, 11.5, 16.0, 15.5 ], "rotation": 90, "autoUv": false },
+								"down": { "texture": "#side", "uv": [ 0.0, 7.5, 16.0, 11.5 ], "rotation": 90, "autoUv": false }
+							}
+						},
+						{
+							"name": "firewood3",
+							"from": [ 1.8, -7.8, -0.3 ],
+							"to": [ 3.4, -6.2, 6.1 ],
+							"rotationOrigin": [ 2.6, -7.0, 2.9 ],
+							"rotationX": -142.0,
+							"rotationY": 90.0,
+							"faces": {
+								"north": { "texture": "#south", "uv": [ 0.0, 12.0, 4.0, 16.0 ], "autoUv": false },
+								"east": { "texture": "#side", "uv": [ 0.0, 4.0, 16.0, 8.0 ], "autoUv": false },
+								"south": { "texture": "#south", "uv": [ 12.0, 0.0, 16.0, 4.0 ], "autoUv": false },
+								"west": { "texture": "#bark", "uv": [ 0.0, 3.5, 16.0, 7.5 ], "autoUv": false },
+								"up": { "texture": "#bark", "uv": [ 0.0, 11.5, 16.0, 15.5 ], "rotation": 90, "autoUv": false },
+								"down": { "texture": "#side", "uv": [ 0.0, 7.5, 16.0, 11.5 ], "rotation": 90, "autoUv": false }
+							}
+						},
+						{
+							"name": "firewood4",
+							"from": [ 1.4398, -7.38, -1.16 ],
+							"to": [ 2.7198, -6.1, 4.96 ],
+							"rotationOrigin": [ 2.08, -6.74, 1.4 ],
+							"rotationX": 24.0,
+							"rotationY": 90.0,
+							"faces": {
+								"north": { "texture": "#south", "uv": [ 0.0, 12.0, 4.0, 16.0 ], "autoUv": false },
+								"east": { "texture": "#side", "uv": [ 0.0, 4.0, 16.0, 8.0 ], "autoUv": false },
+								"south": { "texture": "#south", "uv": [ 12.0, 0.0, 16.0, 4.0 ], "autoUv": false },
+								"west": { "texture": "#bark", "uv": [ 0.0, 3.5, 16.0, 7.5 ], "autoUv": false },
+								"up": { "texture": "#bark", "uv": [ 0.0, 11.5, 16.0, 15.5 ], "rotation": 90, "autoUv": false },
+								"down": { "texture": "#side", "uv": [ 0.0, 7.5, 16.0, 11.5 ], "rotation": 90, "autoUv": false }
+							}
+						},
+						{
+							"name": "rope_root",
+							"from": [ -5.5, -4.5, -6.0 ],
+							"to": [ -5.5, -4.5, -6.0 ],
+							"rotationOrigin": [ -5.5, -4.5, -6.0 ],
+							"faces": {
+								"north": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"east": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"south": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"west": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"up": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"down": { "texture": "#bark", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+							},
+							"children": [
+								{
+									"name": "ropeleft1",
+									"from": [ 6.0, 0.5, 10.4 ],
+									"to": [ 6.5, 4.0, 10.9 ],
+									"rotationOrigin": [ 6.0, 0.5, 10.4 ],
+									"rotationX": -175.0,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "ropeleft2",
+									"from": [ 6.02, -3.0, 10.1 ],
+									"to": [ 6.52, -1.5, 10.6 ],
+									"rotationOrigin": [ 6.0, -3.0, 10.1 ],
+									"rotationX": -140.0,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "ropeleft3",
+									"from": [ 6.0, -4.15, 9.1358 ],
+									"to": [ 6.5, -1.15, 9.6358 ],
+									"rotationOrigin": [ 6.0, -4.1491, 9.1358 ],
+									"rotationX": -67.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "ropeleft4",
+									"from": [ 6.02, -3.0019, 6.3642 ],
+									"to": [ 6.52, -0.5019, 6.8642 ],
+									"rotationOrigin": [ 6.0, -3.001, 6.3642 ],
+									"rotationX": -17.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "ropeleft5",
+									"from": [ 6.0, -0.6177, 5.6124 ],
+									"to": [ 6.5, 0.8823, 6.1124 ],
+									"rotationOrigin": [ 6.0, -0.6167, 5.6124 ],
+									"rotationX": 32.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "roperight1",
+									"from": [ 9.5, 0.5, 10.4 ],
+									"to": [ 10.0, 4.0, 10.9 ],
+									"rotationOrigin": [ 9.5, 0.5, 10.4 ],
+									"rotationX": -175.0,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 7.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "roperight2",
+									"from": [ 9.52, -3.0, 10.1 ],
+									"to": [ 10.02, -1.5, 10.6 ],
+									"rotationOrigin": [ 9.5, -3.0, 10.1 ],
+									"rotationX": -140.0,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "roperight3",
+									"from": [ 9.5, -4.15, 9.1358 ],
+									"to": [ 10.0, -1.15, 9.6358 ],
+									"rotationOrigin": [ 9.5, -4.1491, 9.1358 ],
+									"rotationX": -67.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "roperight4",
+									"from": [ 9.52, -3.0019, 6.3642 ],
+									"to": [ 10.02, -0.5019, 6.8642 ],
+									"rotationOrigin": [ 9.5, -3.001, 6.3642 ],
+									"rotationX": -17.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 5.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "roperight5",
+									"from": [ 9.5, -0.6177, 5.6124 ],
+									"to": [ 10.0, 0.8823, 6.1124 ],
+									"rotationOrigin": [ 9.5, -0.6167, 5.6124 ],
+									"rotationX": 32.5,
+									"faces": {
+										"north": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"east": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 1.0, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#ropeold", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]}

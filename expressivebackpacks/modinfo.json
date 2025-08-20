@@ -1,0 +1,14 @@
+{
+    "type": "code",
+    "modid": "expressivebackpacks",
+    "name": "Expressive Backpacks",
+    "authors": [
+        "nanotect"
+    ],
+    "description": "Add backpacks that change appearance based on their content",
+    "version": "1.0.0",
+    "dependencies": {
+      "game": "1.20.0",
+      "attributerenderinglibrary": "1.0.0"
+    }
+}

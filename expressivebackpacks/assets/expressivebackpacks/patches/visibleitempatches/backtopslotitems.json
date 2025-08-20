@@ -1,0 +1,20 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplaypropsByType",
+    "value": {
+      "*": {
+        "slot": "backtopslot",
+        "priority": 99,
+        "codesByBackpackType": {
+          "normal": {
+            "backtopslot": "blanket",
+            "blanket": "{type}"
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/wearable/animal/blanket.json",
+    "side": "server"
+  }
+]

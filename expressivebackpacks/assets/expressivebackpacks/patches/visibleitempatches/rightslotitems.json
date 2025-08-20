@@ -1,0 +1,48 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplaypropsByType",
+    "value": {
+      "*-scroll": {
+        "slot": "rightslot",
+        "priority": 99,
+        "codesByBackpackType": {
+          "normal": {
+            "rightslot": "scroll"
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/lore/lore.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "rightslot",
+      "priority": 99,
+      "codesByBackpackType": {
+        "normal": {
+          "rightslot": "scroll"
+        }
+      }
+    },
+    "file": "game:itemtypes/utility/locatormap.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplayprops",
+    "value": {
+      "slot": "rightslot",
+      "codesByBackpackType": {
+        "normal": {
+          "rightslot": "resource/stick"
+        }
+      }
+    },
+    "file": "game:itemtypes/resource/stick.json",
+    "side": "server"
+  }
+]

@@ -1,0 +1,23 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributesByType/*-up/backpackdisplayprops",
+    "value": {
+      "slot": "slotbl",
+      "priority": 50,
+      "codesByBackpackType": {
+        "normal": {
+          "bottomleftslot": "lantern"
+        }
+      },
+      "copyCollectibleAttributes": true,
+      "sourceAndDestinationPaths": {
+        "material": "lanternmaterial",
+        "lining": "lanternlining",
+        "glass": "lanternglass"
+      }
+    },
+    "file": "game:blocktypes/metal/lantern.json",
+    "side": "server"
+  }
+]

@@ -1,0 +1,19 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes/backpackdisplaypropsByType",
+    "value": {
+      "*-cylinder02": {
+        "slot": "topslot",
+        "priority": 99,
+        "codesByBackpackType": {
+          "normal": {
+            "topslot": "cylindertop"
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/jonas/jonasparts.json",
+    "side": "server"
+  }
+]

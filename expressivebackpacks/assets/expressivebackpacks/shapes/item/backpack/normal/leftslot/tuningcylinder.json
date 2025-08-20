@@ -1,0 +1,143 @@
+{
+	"editor": {
+		"collapsedPaths": "",
+		"allAngles": true,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+		"charcoal": "game:block/coal/charcoal",
+		"bpcylindercolor": "game:block/liquid/dye/red",
+		"ebony": "game:block/wood/debarked/ebony"
+	},
+	"elements": [
+		{
+			"name": "attachment_base",
+			"stepParentName": "backpack",
+			"from": [ 0.0, 0.0, 0.0 ],
+			"to": [ 0.0, 0.0, 0.0 ],
+			"faces": {
+				"north": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"east": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"south": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"west": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"up": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"down": { "texture": "#straps", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+			},
+			"children": [
+				{
+					"name": "CYLINDERMOVER",
+					"from": [ -0.3, 0.1, 1.8 ],
+					"to": [ 0.7, 1.1, 2.8 ],
+					"rotationOrigin": [ 0.2, 0.1, 2.3 ],
+					"rotationX": 10.0,
+					"rotationY": 30.0,
+					"rotationZ": 25.0,
+					"faces": {
+						"north": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false },
+						"east": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false },
+						"south": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false },
+						"west": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false },
+						"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false },
+						"down": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "autoUv": false, "enabled": false }
+					},
+					"children": [
+						{
+							"name": "CylinderEW",
+							"from": [ -0.125, 0.15, -0.125 ],
+							"to": [ 1.125, 4.15, 1.125 ],
+							"rotationOrigin": [ 0.5, 0.15, 0.5 ],
+							"faces": {
+								"north": { "texture": "#charcoal", "uv": [ 3.0, 3.0, 5.5, 11.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"east": { "texture": "#charcoal", "uv": [ 9.5, 4.5, 12.0, 12.5 ], "autoUv": false },
+								"south": { "texture": "#charcoal", "uv": [ 8.5, 4.0, 11.0, 12.0 ], "autoUv": false },
+								"west": { "texture": "#charcoal", "uv": [ 5.0, 5.5, 7.5, 13.5 ], "autoUv": false },
+								"up": { "texture": "#bpcylindercolor", "uv": [ 9.0, 10.5, 11.5, 13.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"down": { "texture": "#null", "uv": [ 0.0, 0.0, 2.5, 2.5 ], "autoUv": false, "enabled": false }
+							},
+							"children": [
+								{
+									"name": "Holes",
+									"from": [ 0.5, -0.155, 0.5 ],
+									"to": [ 0.75, 4.005, 0.75 ],
+									"rotationOrigin": [ 0.5, -0.15, 0.5 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "autoUv": false, "enabled": false },
+										"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "autoUv": false, "enabled": false },
+										"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "autoUv": false, "enabled": false },
+										"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "autoUv": false, "enabled": false },
+										"up": { "texture": "#charcoal", "uv": [ 15.0, 12.5, 15.5, 13.0 ], "autoUv": false },
+										"down": { "texture": "#charcoal", "uv": [ 1.5, 10.0, 2.0, 10.5 ], "autoUv": false }
+									}
+								}
+							]
+						},
+						{
+							"name": "PlatformTopNorth",
+							"from": [ -0.125, 4.0, -0.375 ],
+							"to": [ 1.125, 4.15, -0.125 ],
+							"rotationOrigin": [ -0.125, 4.0, -0.375 ],
+							"faces": {
+								"north": { "texture": "#ebony", "uv": [ 4.5, 14.5, 7.0, 15.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"east": { "texture": "#ebony", "uv": [ 15.0, 11.5, 15.5, 12.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"south": { "texture": "#null", "uv": [ 0.0, 0.0, 2.5, 0.5 ], "autoUv": false, "enabled": false },
+								"west": { "texture": "#ebony", "uv": [ 12.0, 5.5, 12.5, 6.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"up": { "texture": "#bpcylindercolor", "uv": [ 1.0, 13.0, 3.5, 13.5 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"down": { "texture": "#ebony", "uv": [ 9.5, 8.5, 12.0, 9.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] }
+							},
+							"children": [
+								{
+									"name": "PlatformTopW",
+									"from": [ -0.25, 0.0, 0.25 ],
+									"to": [ 0.0, 0.15, 1.5 ],
+									"rotationOrigin": [ -0.25, 0.0, 0.25 ],
+									"faces": {
+										"north": { "texture": "#ebony", "uv": [ 12.0, 12.5, 12.5, 13.0 ], "autoUv": false },
+										"east": { "texture": "#null", "uv": [ 0.0, 0.0, 2.5, 0.5 ], "autoUv": false, "enabled": false },
+										"south": { "texture": "#ebony", "uv": [ 14.0, 2.5, 14.5, 3.0 ], "autoUv": false },
+										"west": { "texture": "#ebony", "uv": [ 11.0, 0.0, 13.5, 0.5 ], "autoUv": false },
+										"up": { "texture": "#bpcylindercolor", "uv": [ 4.0, 1.0, 4.5, 3.5 ], "autoUv": false },
+										"down": { "texture": "#ebony", "uv": [ 4.0, 5.0, 4.5, 7.5 ], "autoUv": false }
+									}
+								},
+								{
+									"name": "PlatformTopE",
+									"from": [ 1.25, 0.0, 0.25 ],
+									"to": [ 1.5, 0.15, 1.5 ],
+									"rotationOrigin": [ 1.25, 0.0, 0.25 ],
+									"faces": {
+										"north": { "texture": "#ebony", "uv": [ 11.0, 14.0, 11.5, 14.5 ], "autoUv": false },
+										"east": { "texture": "#ebony", "uv": [ 7.5, 9.0, 10.0, 9.5 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#ebony", "uv": [ 3.5, 10.5, 4.0, 11.0 ], "autoUv": false },
+										"west": { "texture": "#null", "uv": [ 0.0, 0.0, 2.5, 0.5 ], "autoUv": false, "enabled": false },
+										"up": { "texture": "#bpcylindercolor", "uv": [ 10.5, 7.0, 11.0, 9.5 ], "autoUv": false },
+										"down": { "texture": "#ebony", "uv": [ 5.0, 2.0, 5.5, 4.5 ], "autoUv": false }
+									}
+								},
+								{
+									"name": "PlatformTopSouth",
+									"from": [ 0.0, 0.0, 1.5 ],
+									"to": [ 1.25, 0.15, 1.75 ],
+									"rotationOrigin": [ 0.0, 0.0, 1.5 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 2.5, 0.5 ], "autoUv": false, "enabled": false },
+										"east": { "texture": "#ebony", "uv": [ 5.5, 11.0, 6.0, 11.5 ], "autoUv": false },
+										"south": { "texture": "#ebony", "uv": [ 2.5, 10.5, 5.0, 11.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#ebony", "uv": [ 4.0, 9.5, 4.5, 10.0 ], "autoUv": false },
+										"up": { "texture": "#bpcylindercolor", "uv": [ 2.5, 8.0, 5.0, 8.5 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"down": { "texture": "#ebony", "uv": [ 1.0, 10.5, 3.5, 11.0 ], "autoUv": false }
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"animations": [
+	]
+}

@@ -1,0 +1,108 @@
+﻿[
+  {
+    "op": "addmerge",
+    "path": "/attributes/visiblebackpackslotcodes",
+    "value": [
+      "leftslot",
+      "rightslot",
+      "topslot",
+      "backslot",
+      "backtopslot",
+      "bottomslot",
+      "bottomleftslot",
+      "bottomrightslot"
+    ],
+    "file": "game:itemtypes/wearable/bag/backpack.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/behaviors/-",
+    "value": {
+      "name": "ExpressiveBackpacks.LightFromAttributesBehavior"
+    },
+    "file": "game:itemtypes/wearable/bag/backpack.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/behaviors/-",
+    "value": {
+      "name": "AttributeRenderingLibrary.ShapeTexturesFromAttributes",
+      "propertiesByType": {
+        "*": {
+          "shape": {
+            "leftslot-*::rightslot-*::topslot-*::backslot-*::backtopslot-*::bottomslot-*::bottomleftslot-*::bottomrightslot-*": {
+              "base": "game:item/bag/backpack-{type}",
+              "overlays": [
+                { "base": "expressivebackpacks:item/backpack/{type}/leftslot/{leftslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/rightslot/{rightslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/topslot/{topslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/backslot/{backslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/backtopslot/{backtopslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/bottomslot/{bottomslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/bottomleftslot/{bottomleftslot}" },
+                { "base": "expressivebackpacks:item/backpack/{type}/bottomrightslot/{bottomrightslot}" }
+              ]
+            },
+            "*": {
+              "base": "game:item/bag/backpack-{type}"
+            }
+          },
+          "textures": {
+            "*": {
+              "blanket": {
+                "base": "game:item/wearable/hooved/blanket/{blanket}"
+              },
+              "bplanterntexglass": { "base": "game:block/glass/{lanternglass}" },
+              "bplanterntexmaterial": { "base": "game:block/metal/lantern/{lanternmaterial}" },
+              "bplanterntexlining": { "base": "game:block/metal/lantern/{lanternlining}" },
+              "bplanterntexmaterial-deco": { "base": "game:block/metal/lantern/{lanternmaterial}-deco" },
+              "bpcylindercolor": { "base": "game:block/{bpcylindercolor}" }
+            }
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/wearable/bag/backpack.json",
+    "side": "server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/behaviors/-",
+    "value": {
+      "name": "AttributeRenderingLibrary.AttachableToEntityTyped",
+      "propertiesByType": {
+        "*": {
+          "categoryCode": {
+            "*": "backpack"
+          },
+          "attachedShapeBySlotCode": {
+            "leftslot-*::rightslot-*::topslot-*::backslot-*::backtopslot-*::bottomslot-*::bottomleftslot-*::bottomrightslot-*": {
+              "*": {
+                "base": "game:item/bag/backpack-{type}-attached",
+                "overlays": [
+                  { "base": "expressivebackpacks:item/backpack/{type}/leftslot/{leftslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/rightslot/{rightslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/topslot/{topslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/backslot/{backslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/backtopslot/{backtopslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/bottomslot/{bottomslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/bottomleftslot/{bottomleftslot}-attached" },
+                  { "base": "expressivebackpacks:item/backpack/{type}/bottomrightslot/{bottomrightslot}-attached" }
+                ]
+              }
+            },
+            "*": {
+              "*": {
+                "base": "game:item/bag/backpack-{type}-attached"
+              }
+            }
+          }
+        }
+      }
+    },
+    "file": "game:itemtypes/wearable/bag/backpack.json",
+    "side": "server"
+  }
+]
